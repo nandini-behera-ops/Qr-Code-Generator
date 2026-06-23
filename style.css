@@ -1,0 +1,48 @@
+body {
+  background-color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.container {
+  width: 500px;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+.container h1 {
+  font-family: "Courier New";
+  font-size: 1rem;
+}
+.container input {
+  width: 90%;
+  padding: 1rem;
+  border: none;
+  background-color: #ccc;
+  border-radius: 0.4rem;
+}
+.container button {
+  width: 90%;
+  margin-left: 1rem;
+  padding: 1rem;
+  border-radius: 0.4rem;
+  border: none;
+  background-color: rgba(0, 0, 255, 0.685);
+  color: white;
+  margin-top: 1rem;
+}
+img {
+  position: relative;
+  left: 30%;
+  margin: 1rem;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  transition:
+    transform 0.6s ease,
+    box-shadow 0.6s ease;
+}
+img:hover {
+  transform: scale(1.05) translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
